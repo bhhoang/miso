@@ -1,0 +1,19 @@
+/* Custom styles for Material UI Medical App */
+
+/* Remove focus outline for better Material UI integration */
+input:focus {
+  outline: none;
+}
+
+/* Custom file input styling */
+input[type="file"] {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
